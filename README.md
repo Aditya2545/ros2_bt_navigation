@@ -3,6 +3,13 @@
 Autonomous multi-waypoint patrol robot using ROS 2 Humble, Nav2, and custom
 C++ Behavior Tree nodes (BehaviorTree.CPP v4). Simulated on TurtleBot3 in Gazebo.
 
+
+## Demo
+
+
+> Robot navigating waypoints autonomously using Nav2 and custom Behavior Tree nodes.
+> Left: Gazebo simulation | Right: RViz2 showing map and planned path
+
 ## Features
 - Custom C++ BT nodes: PatrolWaypoint, CheckBattery (BehaviorTree.CPP v4)
 - Nav2 NavigateToPose action client with Fallback recovery
