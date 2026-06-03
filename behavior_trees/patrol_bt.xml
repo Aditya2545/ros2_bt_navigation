@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<root BTCPP_format="4" main_tree_to_execute="PatrolTree">
+  <BehaviorTree ID="PatrolTree">
+    <KeepRunningUntilFailure>
+      <Sequence>
+        <CheckBattery battery_threshold="20.0"/>
+        <Fallback>
+          <PatrolWaypoint waypoint_name="WP1" goal_x="1.5" goal_y="0.0"/>
+          <AlwaysSuccess/>
+        </Fallback>
+        <Fallback>
+          <PatrolWaypoint waypoint_name="WP2" goal_x="1.5" goal_y="1.5"/>
+          <AlwaysSuccess/>
+        </Fallback>
+        <Fallback>
+          <PatrolWaypoint waypoint_name="WP3" goal_x="0.0" goal_y="1.5"/>
+          <AlwaysSuccess/>
+        </Fallback>
+      </Sequence>
+    </KeepRunningUntilFailure>
+  </BehaviorTree>
+</root>
